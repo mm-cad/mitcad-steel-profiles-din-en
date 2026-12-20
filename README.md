@@ -27,7 +27,7 @@ A free parametric component library for **MitCad** featuring common European str
 
 All profile configurations are automatically generated from the `.csv` tables (semicolon-separated) and the master `.mitcad` models.
 
-1. Add new dimensions to the corresponding `.csv` file (or create a new `.mitcad` + `.csv` pair and register it in `PROFILE_META`).
+1. Add new dimensions to the corresponding `.csv` file (or create a new `.mitcad` + `.csv` pair and register it in `PROFILE_STEEL`).
 2. Run the generator script:
    ```bash
    python3 build_library.py
