@@ -1,44 +1,42 @@
 {
   "format": "mitcad-library",
   "version": 1,
-  "id": "eigene-stahlprofile",
-  "name": "Eigene Stahlprofile",
-  "description": "Eigene parametrische Stahlprofile",
+  "id": "steel-profiles-din-en",
+  "name": "Steel Profiles (DIN / EN)",
+  "description": "Parametric European steel profiles according to DIN / EN standards",
   "library_version": "1.0.0",
   "license": "MIT",
   "authors": [
-    "Matthias"
+    "mm-cad"
   ],
   "units": "mm",
   "categories": [
     {
-      "id": "flachstahl",
-      "name": "Stahlprofile/Flachstahl"
+      "id": "flat-bars",
+      "name": "Steel Profiles/Flat Bars"
     },
     {
-      "id": "rundrohr",
-      "name": "Stahlprofile/Rundrohre"
+      "id": "round-tubes",
+      "name": "Steel Profiles/Round Tubes"
     },
     {
-      "id": "vierkantrohr",
-      "name": "Stahlprofile/Vierkantrohre"
+      "id": "rectangular-tubes",
+      "name": "Steel Profiles/Rectangular Tubes"
     },
     {
-      "id": "winkelstahl",
-      "name": "Stahlprofile/Winkelstahl"
+      "id": "steel-angles",
+      "name": "Steel Profiles/Steel Angles"
     }
   ],
   "components": [
     {
       "id": "flachstahl-custom",
       "path": "flachstahl.mitcad",
-      "category": "flachstahl",
-      "name": "Flachstahl EN 10058",
+      "category": "flat-bars",
+      "name": "Flat Steel Bar EN 10058",
       "standard": "EN 10058",
       "designation": "{Size} L={Length}",
       "license": "MIT",
-      "supplier": "stahl-shop24",
-      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "12x5": {
           "standards": [
@@ -565,13 +563,11 @@
     {
       "id": "rundrohr-custom",
       "path": "rundrohr.mitcad",
-      "category": "rundrohr",
-      "name": "Rundrohr Stahl EN 10255 / EN 10219",
+      "category": "round-tubes",
+      "name": "Round Steel Tube EN 10255 / EN 10219",
       "standard": "EN 10255",
       "designation": "{Size} L={Length}",
       "license": "MIT",
-      "supplier": "stahl-shop24",
-      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "10x2": {
           "standards": [
@@ -798,13 +794,11 @@
     {
       "id": "vierkantrohr-custom",
       "path": "vierkantrohr.mitcad",
-      "category": "vierkantrohr",
-      "name": "Quadrat- und Rechteckrohr EN 10219-2",
+      "category": "rectangular-tubes",
+      "name": "Square & Rectangular Tube EN 10219-2",
       "standard": "EN 10219-2",
       "designation": "{Size} L={Length}",
       "license": "MIT",
-      "supplier": "stahl-shop24",
-      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "15x15x1.5": {
           "standards": [
@@ -1026,13 +1020,11 @@
     {
       "id": "winkelstahl-custom",
       "path": "winkelstahl.mitcad",
-      "category": "winkelstahl",
-      "name": "Winkelstahl EN 10056-1",
+      "category": "steel-angles",
+      "name": "Steel Angle EN 10056-1",
       "standard": "EN 10056-1",
       "designation": "{Size} L={Length}",
       "license": "MIT",
-      "supplier": "stahl-shop24",
-      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "10x10x2": {
           "standards": [
