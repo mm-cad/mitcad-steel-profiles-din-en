@@ -39,8 +39,284 @@
         "EN 10056"
       ],
       "license": "MIT",
-      "designation": "L {Size} L={Length}"
+      "designation": "L {Size} L={Length}",
+      "rows": {
+        "10x10x2": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "15x15x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "20x20x2": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "20x20x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "20x20x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "25x25x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "25x25x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "30x20x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "30x20x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "30x30x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "30x30x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "30x30x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "35x35x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "35x35x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "35x35x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x20x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x20x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x40x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x40x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x40x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "40x40x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "45x30x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "45x30x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "45x45x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x30x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x40x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x50x3": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x50x4": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x50x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "50x50x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x30x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x30x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x40x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x40x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x60x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "60x60x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "65x65x7": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "70x50x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "70x70x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "75x50x5": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "80x40x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "80x40x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "80x60x7": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "80x80x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "80x80x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "90x60x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "100x50x6": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "100x50x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "100x65x7": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "100x100x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "120x80x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "120x80x10": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "120x120x10": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "130x65x8": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        },
+        "150x75x9": {
+          "standards": [
+            "EN 10056-1"
+          ]
+        }
+      }
     }
   ]
 }
-
