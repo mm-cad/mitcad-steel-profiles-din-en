@@ -21,7 +21,7 @@
       "name": "Stahlprofile/Winkelstahl"
     }
   ],
-  "parts": [
+  "components": [
     {
       "id": "winkelstahl-en-10056",
       "path": "winkelstahl.mitcad",
