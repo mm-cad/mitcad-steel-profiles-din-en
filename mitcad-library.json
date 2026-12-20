@@ -3,19 +3,26 @@
   "version": 1,
   "id": "eigene-stahlprofile",
   "name": "Eigene Stahlprofile",
-  "description": "Winkelstahl nach EN 10056-1 / DIN 1028",
+  "description": "Eigene parametrische Stahlprofile",
   "library_version": "1.0.0",
   "license": "MIT",
   "authors": [
     "Matthias"
   ],
-  "sources": [
-    "EN 10056-1",
-    "DIN 1028",
-    "DIN 1029"
-  ],
   "units": "mm",
   "categories": [
+    {
+      "id": "flachstahl",
+      "name": "Stahlprofile/Flachstahl"
+    },
+    {
+      "id": "rundrohr",
+      "name": "Stahlprofile/Rundrohre"
+    },
+    {
+      "id": "vierkantrohr",
+      "name": "Stahlprofile/Vierkantrohre"
+    },
     {
       "id": "winkelstahl",
       "name": "Stahlprofile/Winkelstahl"
@@ -23,23 +30,1001 @@
   ],
   "components": [
     {
-      "id": "winkelstahl-en-10056",
+      "id": "flachstahl-custom",
+      "path": "flachstahl.mitcad",
+      "category": "flachstahl",
+      "name": "Flachstahl EN 10058",
+      "standard": "EN 10058",
+      "designation": "{Size} L={Length}",
+      "license": "MIT",
+      "rows": {
+        "12x5": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "16x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "20x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "20x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "20x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "20x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "25x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "30x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "35x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "35x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "35x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "40x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "45x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "45x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "50x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "55x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "55x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "55x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "55x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "60x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "65x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "70x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "75x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "75x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "80x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "90x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "90x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "90x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "90x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x4": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "100x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x5": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "120x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "140x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x15": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "160x20": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "180x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "180x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "180x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "180x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "200x6": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "200x8": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "200x10": {
+          "standards": [
+            "EN 10058"
+          ]
+        },
+        "200x12": {
+          "standards": [
+            "EN 10058"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rundrohr-custom",
+      "path": "rundrohr.mitcad",
+      "category": "rundrohr",
+      "name": "Rundrohr Stahl EN 10255 / EN 10219",
+      "standard": "EN 10255",
+      "designation": "{Size} L={Length}",
+      "license": "MIT",
+      "rows": {
+        "10x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "13.5x2.35": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "15x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "17.2x2.35": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "20x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "21.3x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "21.3x2.65": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "21.3x3.25": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "25x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "26.9x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "26.9x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "26.9x3.25": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "30x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "33.7x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "33.7x2.5": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "33.7x3.25": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "33.7x4.05": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "38x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "40x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "42.4x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "42.4x2.5": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "42.4x3.25": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "42.4x4.05": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "44.5x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "48.3x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "48.3x2.5": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "48.3x3.25": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "48.3x4.05": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "51x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "57x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "60.3x2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "60.3x2.5": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "60.3x2.9": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "60.3x3.65": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "63.5x2.9": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "70x2.9": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "76.1x2.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "82.5x3.2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "88.9x3.2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "101.6x3.2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "108x2.9": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "114.3x3.2": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "127x4": {
+          "standards": [
+            "EN 10255"
+          ]
+        },
+        "139.7x3.6": {
+          "standards": [
+            "EN 10255"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vierkantrohr-custom",
+      "path": "vierkantrohr.mitcad",
+      "category": "vierkantrohr",
+      "name": "Quadrat- und Rechteckrohr EN 10219-2",
+      "standard": "EN 10219-2",
+      "designation": "{Size} L={Length}",
+      "license": "MIT",
+      "rows": {
+        "15x15x1.5": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "20x20x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "25x25x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "30x30x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "30x30x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "35x35x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "40x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "40x40x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x50x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x50x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x50x4": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x60x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x60x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "70x70x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "80x80x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "90x90x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "100x100x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "30x15x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "30x20x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "35x25x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "40x20x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "40x30x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "45x25x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x20x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x25x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x30x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x30x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "50x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x20x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x30x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "60x40x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "70x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "80x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "80x40x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "80x50x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "80x60x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "100x40x2": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "100x40x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "100x50x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "100x60x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "120x40x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        },
+        "120x60x3": {
+          "standards": [
+            "EN 10219-2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "winkelstahl-custom",
       "path": "winkelstahl.mitcad",
       "category": "winkelstahl",
       "name": "Winkelstahl EN 10056-1",
       "standard": "EN 10056-1",
-      "description": "Warmgewalzter gleichschenkliger und ungleichschenkliger Winkelstahl nach EN 10056-1 / DIN 1028.",
-      "keywords": [
-        "winkelstahl",
-        "winkel",
-        "L-profil",
-        "stahlprofil",
-        "angle",
-        "steel",
-        "EN 10056"
-      ],
+      "designation": "{Size} L={Length}",
       "license": "MIT",
-      "designation": "L {Size} L={Length}",
       "rows": {
         "10x10x2": {
           "standards": [

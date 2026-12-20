@@ -1176,7 +1176,7 @@
       "r1",
       "r2"
     ],
-    "default": "40x40x4",
+    "default": "10x10x2",
     "rows": [
       {
         "name": "10x10x2",
