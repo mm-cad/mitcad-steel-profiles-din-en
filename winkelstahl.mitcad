@@ -77,22 +77,6 @@
       "value": 3.0,
       "comment": "Sketch1 fillet radius",
       "owner": "F1"
-    },
-    {
-      "name": "d5",
-      "expression": "27 mm",
-      "unit": "mm",
-      "value": 27.0,
-      "comment": "Sketch1 length (driven)",
-      "owner": "F1"
-    },
-    {
-      "name": "d6",
-      "expression": "4.000000000000369 mm",
-      "unit": "mm",
-      "value": 4.000000000000369,
-      "comment": "Sketch1 line_distance (driven)",
-      "owner": "F1"
     }
   ],
   "features": [
@@ -478,23 +462,11 @@
           "value": "d4"
         },
         {
-          "id": "k33",
-          "type": "length",
-          "line": "c8",
-          "driven": true,
-          "reference": "d5",
-          "text": [
-            33.24885191789071,
-            -1.394114718729261
-          ]
-        },
-        {
           "id": "k34",
           "type": "line_distance",
           "a": "c14",
           "b": "c8",
-          "driven": true,
-          "reference": "d6",
+          "value": "t",
           "text": [
             50.423466012919555,
             1.7029468393906946
@@ -659,13 +631,6 @@
             "k30",
             "k31",
             "k32"
-          ]
-        },
-        {
-          "id": 19,
-          "kind": "add_dimension",
-          "constraints": [
-            "k33"
           ]
         },
         {
@@ -1826,7 +1791,7 @@
   ],
   "statistics": {
     "created": "2026-12-20T11:14:43Z",
-    "last_saved": "2026-12-20T17:47:13Z",
+    "last_saved": "2026-12-20T17:51:59Z",
     "last_saved_by": "matthias",
     "last_saved_with": "MitCad 0.93.0"
   },
