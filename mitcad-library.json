@@ -37,6 +37,7 @@
       "standard": "EN 10058",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "preview": "previews/flachstahl.png",
       "rows": {
         "12x5": {
           "standards": [
@@ -568,6 +569,7 @@
       "standard": "EN 10255",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "preview": "previews/rundrohr.png",
       "rows": {
         "10x2": {
           "standards": [
@@ -799,6 +801,7 @@
       "standard": "EN 10219-2",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "preview": "previews/vierkantrohr.png",
       "rows": {
         "15x15x1.5": {
           "standards": [
@@ -1025,6 +1028,7 @@
       "standard": "EN 10056-1",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "preview": "previews/winkelstahl.png",
       "rows": {
         "10x10x2": {
           "standards": [

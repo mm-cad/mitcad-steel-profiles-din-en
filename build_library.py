@@ -3,6 +3,7 @@ import glob
 import json
 import os
 import subprocess
+import base64
 
 # Profile configuration: filename -> (Display Name, Standard, Category ID, Category Name)
 PROFILE_STEEL = {
@@ -31,6 +32,14 @@ for csv_path in sorted(glob.glob("*.csv")):
 
     with open(mitcad_path, "r", encoding="utf-8") as f:
         doc = json.load(f)
+
+    preview_rel = None
+    if "preview" in doc and "data" in doc["preview"]:
+        os.makedirs("previews", exist_ok=True)
+        preview_rel = f"previews/{base}.png"
+        with open(preview_rel, "wb") as pf:
+            pf.write(base64.b64decode(doc["preview"]["data"]))
+
 
     # 1. Convert all used parameters + Length into free user parameters
     for p in doc["parameters"]:
@@ -84,6 +93,7 @@ for csv_path in sorted(glob.glob("*.csv")):
         "standard": std,
         "designation": "{Size} L={Length}",
         "license": "MIT",
+        **({"preview": preview_rel} if preview_rel else {}),
         "rows": lib_rows
     })
     print(f"OK: {mitcad_path} updated with {len(config_rows)} configurations.")
@@ -106,6 +116,6 @@ library = {
 with open("mitcad-library.json", "w", encoding="utf-8") as f:
     json.dump(library, f, indent=2)
 
-subprocess.run(["git", "add", "*.mitcad", "*.csv", "mitcad-library.json", "build_library.py", "README.md"], check=False)
+subprocess.run(["git", "add", "*.mitcad", "*.csv", "mitcad-library.json", "build_library.py", "README.md", "previews/"], check=False)
 subprocess.run(["git", "commit", "-m", "Update parametric steel profiles library"], check=False)
 
