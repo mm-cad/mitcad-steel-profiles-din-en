@@ -1,0 +1,16 @@
+{
+    "active": "2026-12-20T11:16:16Z",
+    "application_version": "0.93.0",
+    "boot": "10fdbf94914b2dfa",
+    "computer": "buero",
+    "format": "mitcad-design-lock",
+    "login": "matthias",
+    "machine": "bdca3e798ea7f247",
+    "name": "matthias",
+    "pid": 11711,
+    "pid_space": "pid:[4026531836]",
+    "pid_started": "94540",
+    "session": "56258c1d-8137-4e6a-ac0c-363edff5b114",
+    "since": "2026-12-20T11:14:43Z",
+    "version": 1
+}
