@@ -43,8 +43,7 @@
       "expression": "1000 mm",
       "unit": "mm",
       "value": 1000.0,
-      "comment": "Extrude1 distance",
-      "owner": "F2"
+      "comment": "Extrude1 distance"
     },
     {
       "name": "d2",
