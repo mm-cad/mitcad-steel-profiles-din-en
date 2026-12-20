@@ -39,7 +39,7 @@
         "EN 10056"
       ],
       "license": "MIT",
-      "designation": "L {A}x{B}x{t} L={Length}"
+      "designation": "L {Size} L={Length}"
     }
   ]
 }
