@@ -84,6 +84,8 @@ for csv_path in sorted(glob.glob("*.csv")):
         "standard": std,
         "designation": "{Size} L={Length}",
         "license": "MIT",
+        "supplier": "stahl-shop24",
+        "supplier_url": "https://www.stahl-shop24.de",
         "rows": lib_rows
     })
     print(f"OK: {mitcad_path} mit {len(config_rows)} Varianten aktualisiert.")

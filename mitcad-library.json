@@ -37,6 +37,8 @@
       "standard": "EN 10058",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "supplier": "stahl-shop24",
+      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "12x5": {
           "standards": [
@@ -568,6 +570,8 @@
       "standard": "EN 10255",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "supplier": "stahl-shop24",
+      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "10x2": {
           "standards": [
@@ -799,6 +803,8 @@
       "standard": "EN 10219-2",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "supplier": "stahl-shop24",
+      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "15x15x1.5": {
           "standards": [
@@ -1025,6 +1031,8 @@
       "standard": "EN 10056-1",
       "designation": "{Size} L={Length}",
       "license": "MIT",
+      "supplier": "stahl-shop24",
+      "supplier_url": "https://www.stahl-shop24.de",
       "rows": {
         "10x10x2": {
           "standards": [
