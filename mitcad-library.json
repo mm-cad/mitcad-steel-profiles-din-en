@@ -1,10 +1,7 @@
 {
   "name": "Eigene Stahlprofile",
   "version": 1,
-  "id": "mitcad-winkel",
-  "library_version": "0.1",
-  "description": "Mitcad Winkel",
-  "parts":[
+  "parts": [
     {
       "id": "winkelstahl-en-10056",
       "name": "Winkelstahl (EN 10056-1 / DIN 1028)",
