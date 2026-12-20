@@ -1,13 +1,458 @@
 {
-  "format": 1,
-  "name": "Eigene Stahlprofile",
+  "format": "mitcad-library",
   "version": 1,
-  "components": [
+  "id": "eigene-stahlprofile",
+  "name": "Eigene Stahlprofile",
+  "description": "Winkelstahl nach EN 10056-1 / DIN 1028",
+  "library_version": "1.0.0",
+  "license": "MIT",
+  "authors": [
+    "Matthias"
+  ],
+  "sources": [
+    "EN 10056-1",
+    "DIN 1028",
+    "DIN 1029"
+  ],
+  "units": "mm",
+  "categories": [
+    {
+      "id": "winkelstahl",
+      "name": "Stahlprofile/Winkelstahl"
+    }
+  ],
+  "parts": [
     {
       "id": "winkelstahl-en-10056",
-      "name": "Winkelstahl (EN 10056-1 / DIN 1028)",
-      "path": "winkelstahl.mitcad"
-    }
-  ]
+      "path": "winkelstahl.mitcad",
+      "category": "winkelstahl",
+      "name": "Winkelstahl EN 10056-1",
+      "standard": "EN 10056-1",
+      "description": "Warmgewalzter gleichschenkliger und ungleichschenkliger Winkelstahl nach EN 10056-1 / DIN 1028.",
+      "keywords": [
+        "winkelstahl",
+        "winkel",
+        "L-profil",
+        "stahlprofil",
+        "angle",
+        "steel",
+        "EN 10056"
+      ],
+      "license": "MIT",
+      "designation": "L {A}x{B}x{t} L={Length}",
+      "build": {
+        "role": "profile",
+        "material": {
+          "density": 7850
+        },
+        "length": {
+          "parameter": "Length",
+          "min": 10,
+          "max": 6000,
+          "default": 1000,
+          "stock": [
+            6000
+          ]
+        },
+        "section": {
+          "width": "40 mm",
+          "height": "40 mm"
+        },
+        "mass_per_metre": "2.417 kg",
+        "rows": {
+          "10x10x2": {
+            "section": {
+              "width": "10 mm",
+              "height": "10 mm"
+            },
+            "mass_per_metre": "0.286 kg"
+          },
+          "15x15x3": {
+            "section": {
+              "width": "15 mm",
+              "height": "15 mm"
+            },
+            "mass_per_metre": "0.643 kg"
+          },
+          "20x20x2": {
+            "section": {
+              "width": "20 mm",
+              "height": "20 mm"
+            },
+            "mass_per_metre": "0.607 kg"
+          },
+          "20x20x3": {
+            "section": {
+              "width": "20 mm",
+              "height": "20 mm"
+            },
+            "mass_per_metre": "0.882 kg"
+          },
+          "20x20x4": {
+            "section": {
+              "width": "20 mm",
+              "height": "20 mm"
+            },
+            "mass_per_metre": "1.141 kg"
+          },
+          "25x25x3": {
+            "section": {
+              "width": "25 mm",
+              "height": "25 mm"
+            },
+            "mass_per_metre": "1.117 kg"
+          },
+          "25x25x4": {
+            "section": {
+              "width": "25 mm",
+              "height": "25 mm"
+            },
+            "mass_per_metre": "1.455 kg"
+          },
+          "30x20x3": {
+            "section": {
+              "width": "20 mm",
+              "height": "30 mm"
+            },
+            "mass_per_metre": "1.12 kg"
+          },
+          "30x20x4": {
+            "section": {
+              "width": "20 mm",
+              "height": "30 mm"
+            },
+            "mass_per_metre": "1.458 kg"
+          },
+          "30x30x3": {
+            "section": {
+              "width": "30 mm",
+              "height": "30 mm"
+            },
+            "mass_per_metre": "1.363 kg"
+          },
+          "30x30x4": {
+            "section": {
+              "width": "30 mm",
+              "height": "30 mm"
+            },
+            "mass_per_metre": "1.779 kg"
+          },
+          "30x30x5": {
+            "section": {
+              "width": "30 mm",
+              "height": "30 mm"
+            },
+            "mass_per_metre": "2.18 kg"
+          },
+          "35x35x3": {
+            "section": {
+              "width": "35 mm",
+              "height": "35 mm"
+            },
+            "mass_per_metre": "1.599 kg"
+          },
+          "35x35x4": {
+            "section": {
+              "width": "35 mm",
+              "height": "35 mm"
+            },
+            "mass_per_metre": "2.093 kg"
+          },
+          "35x35x5": {
+            "section": {
+              "width": "35 mm",
+              "height": "35 mm"
+            },
+            "mass_per_metre": "2.572 kg"
+          },
+          "40x20x3": {
+            "section": {
+              "width": "20 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "1.356 kg"
+          },
+          "40x20x4": {
+            "section": {
+              "width": "20 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "1.772 kg"
+          },
+          "40x40x3": {
+            "section": {
+              "width": "40 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "1.844 kg"
+          },
+          "40x40x4": {
+            "section": {
+              "width": "40 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "2.417 kg"
+          },
+          "40x40x5": {
+            "section": {
+              "width": "40 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "2.974 kg"
+          },
+          "40x40x6": {
+            "section": {
+              "width": "40 mm",
+              "height": "40 mm"
+            },
+            "mass_per_metre": "3.516 kg"
+          },
+          "45x30x4": {
+            "section": {
+              "width": "30 mm",
+              "height": "45 mm"
+            },
+            "mass_per_metre": "2.246 kg"
+          },
+          "45x30x5": {
+            "section": {
+              "width": "30 mm",
+              "height": "45 mm"
+            },
+            "mass_per_metre": "2.765 kg"
+          },
+          "45x45x5": {
+            "section": {
+              "width": "45 mm",
+              "height": "45 mm"
+            },
+            "mass_per_metre": "3.378 kg"
+          },
+          "50x30x5": {
+            "section": {
+              "width": "30 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "2.965 kg"
+          },
+          "50x40x5": {
+            "section": {
+              "width": "40 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "3.367 kg"
+          },
+          "50x50x3": {
+            "section": {
+              "width": "50 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "2.326 kg"
+          },
+          "50x50x4": {
+            "section": {
+              "width": "50 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "3.056 kg"
+          },
+          "50x50x5": {
+            "section": {
+              "width": "50 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "3.77 kg"
+          },
+          "50x50x6": {
+            "section": {
+              "width": "50 mm",
+              "height": "50 mm"
+            },
+            "mass_per_metre": "4.469 kg"
+          },
+          "60x30x5": {
+            "section": {
+              "width": "30 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "3.367 kg"
+          },
+          "60x30x6": {
+            "section": {
+              "width": "30 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "3.987 kg"
+          },
+          "60x40x5": {
+            "section": {
+              "width": "40 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "3.759 kg"
+          },
+          "60x40x6": {
+            "section": {
+              "width": "40 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "4.458 kg"
+          },
+          "60x60x5": {
+            "section": {
+              "width": "60 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "4.568 kg"
+          },
+          "60x60x8": {
+            "section": {
+              "width": "60 mm",
+              "height": "60 mm"
+            },
+            "mass_per_metre": "7.088 kg"
+          },
+          "65x65x7": {
+            "section": {
+              "width": "65 mm",
+              "height": "65 mm"
+            },
+            "mass_per_metre": "6.827 kg"
+          },
+          "70x50x6": {
+            "section": {
+              "width": "50 mm",
+              "height": "70 mm"
+            },
+            "mass_per_metre": "5.411 kg"
+          },
+          "70x70x6": {
+            "section": {
+              "width": "70 mm",
+              "height": "70 mm"
+            },
+            "mass_per_metre": "6.38 kg"
+          },
+          "75x50x5": {
+            "section": {
+              "width": "50 mm",
+              "height": "75 mm"
+            },
+            "mass_per_metre": "4.751 kg"
+          },
+          "80x40x6": {
+            "section": {
+              "width": "40 mm",
+              "height": "80 mm"
+            },
+            "mass_per_metre": "5.411 kg"
+          },
+          "80x40x8": {
+            "section": {
+              "width": "40 mm",
+              "height": "80 mm"
+            },
+            "mass_per_metre": "7.075 kg"
+          },
+          "80x60x7": {
+            "section": {
+              "width": "60 mm",
+              "height": "80 mm"
+            },
+            "mass_per_metre": "7.362 kg"
+          },
+          "80x80x6": {
+            "section": {
+              "width": "80 mm",
+              "height": "80 mm"
+            },
+            "mass_per_metre": "7.338 kg"
+          },
+          "80x80x8": {
+            "section": {
+              "width": "80 mm",
+              "height": "80 mm"
+            },
+            "mass_per_metre": "9.63 kg"
+          },
+          "90x60x6": {
+            "section": {
+              "width": "60 mm",
+              "height": "90 mm"
+            },
+            "mass_per_metre": "6.836 kg"
+          },
+          "100x50x6": {
+            "section": {
+              "width": "50 mm",
+              "height": "100 mm"
+            },
+            "mass_per_metre": "6.836 kg"
+          },
+          "100x50x8": {
+            "section": {
+            "width": "50 mm",
+            "height": "100 mm"
+           },
+           "mass_per_metre": "8.972 kg"
+           },
+"100x65x7": {
+"section": {
+"width": "65 mm",
+"height": "100 mm"
+},
+"mass_per_metre": "8.766 kg"
+},
+"100x100x8": {
+"section": {
+"width": "100 mm",
+"height": "100 mm"
+},
+"mass_per_metre": "12.179 kg"
+},
+"120x80x8": {
+"section": {
+"width": "80 mm",
+"height": "120 mm"
+},
+"mass_per_metre": "12.16 kg"
+},
+"120x80x10": {
+"section": {
+"width": "80 mm",
+"height": "120 mm"
+},
+"mass_per_metre": "15.017 kg"
+},
+"120x120x10": {
+"section": {
+"width": "120 mm",
+"height": "120 mm"
+},
+"mass_per_metre": "18.197 kg"
+},
+"130x65x8": {
+"section": {
+"width": "65 mm",
+"height": "130 mm"
+},
+"mass_per_metre": "11.846 kg"
+},
+"150x75x9": {
+"section": {
+"width": "75 mm",
+"height": "150 mm"
+},
+"mass_per_metre": "15.382 kg"
 }
+}
+}
+}
+]
+}
+
+
+
+
+
 
